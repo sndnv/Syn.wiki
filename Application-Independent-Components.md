@@ -9,7 +9,7 @@ _DatabaseManager_ - includes server-specific internal API (can be easily adapted
 _[Connection](https://github.com/sndnv/Syn/wiki/Connection)_ - independent<br>
 _[ConnectionManager](https://github.com/sndnv/Syn/wiki/ConnectionManager)_ - independent<br>
 
-### Low-level Networking:
+### High-level Networking:
 //TODO
 
 ### Instruction Management:
@@ -20,6 +20,9 @@ _[HashGenerator](https://github.com/sndnv/Syn/wiki/HashGenerator)_ - independent
 _[SaltGenerator](https://github.com/sndnv/Syn/wiki/SaltGenerator)_ - independent<br>
 _[KeyGenerator](https://github.com/sndnv/Syn/wiki/KeyGenerator)_ - independent<br>
 _Containers_ - independent<br>
+
+### Storage
+//TODO
 
 ### Utilities:
 _[ThreadPool](https://github.com/sndnv/Syn/wiki/ThreadPool)_ - independent<br>
