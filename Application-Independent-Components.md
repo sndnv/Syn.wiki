@@ -3,6 +3,8 @@ This is a list of components that can be reused in other projects requiring no o
 ### Database Management:
 _DALQueue_ - independent<br>
 _DALCache_ - independent<br>
+_DALDistributedCache_ - TODO <br>
+_DALMigrator_ - TODO <br>
 _DatabaseManager_ - includes server-specific internal API (can be easily adapted/removed)<br>
 
 ### Low-level Networking:
@@ -22,7 +24,9 @@ _[KeyGenerator](https://github.com/sndnv/Syn/wiki/KeyGenerator)_ - independent<b
 _Containers_ - independent<br>
 
 ### Storage
-//TODO
+_[DiskDataPool](https://github.com/sndnv/Syn/wiki/DiskDataPool)_ - independent<br>
+_[MemoryDataPool](https://github.com/sndnv/Syn/wiki/MemoryDataPool)_ - independent<br>
+_[PoolAggregator](https://github.com/sndnv/Syn/wiki/PoolAggregator)_ - independent<br>
 
 ### Utilities:
 _[ThreadPool](https://github.com/sndnv/Syn/wiki/ThreadPool)_ - independent<br>
