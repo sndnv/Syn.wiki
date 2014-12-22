@@ -13,7 +13,7 @@ Required compiler & linker options:
 * -static-libgcc 
 * -static-libstdc++ 
 * -std=c++11
-* including all dependecry files and libraries
+* including all dependency files and libraries
 
 For more info about the two -D options, see [this msdn article](http://msdn.microsoft.com/en-us/library/windows/desktop/aa383745%28v=vs.85%29.aspx).
 
