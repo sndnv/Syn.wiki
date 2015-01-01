@@ -15,7 +15,7 @@ _[ConnectionManager](https://github.com/sndnv/Syn/wiki/ConnectionManager)_ - ind
 //TODO
 
 ### Instruction Management:
-The entire management subsystem is completely independent.
+The entire management subsystem is completely independent (up to and including commit [6763c46](https://github.com/sndnv/Syn/commit/6763c465d44ac74ae2b779f76d5b43cb3f27aec6) from 22.12.14).
 
 ### Security:
 _[HashGenerator](https://github.com/sndnv/Syn/wiki/HashGenerator)_ - independent<br>
