@@ -30,7 +30,7 @@ _Note:_ **CBC**, **PCBC**, **CFB**, **OFB**, **CTR** modes **may** be added in t
         - brainpoolP512r1
 
 ###### Password Derivation Functions
-- **PBKDF2** with **SHA256**, **SHA512**, **SHA3_256**, **SHA3_512**
+- **PBKDF2** with **SHA256**, **SHA512**
 
 ### Dependencies:
 CryptoPP
